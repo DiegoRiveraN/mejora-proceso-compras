@@ -25,4 +25,4 @@ También planteé cómo atender las excepciones: justificar los casos con menos 
 
 ## Documento del caso
 
-[Ver el diagnóstico, los criterios de compra y la propuesta de seguimiento (PDF)](./Mejora_del_Proceso_de_Compras.pdf)
+[Ver el diagnóstico, los criterios de compra y la propuesta de seguimiento (PDF)](./Mejora_del_%20Proceso_de%20_Compras.pdf)
